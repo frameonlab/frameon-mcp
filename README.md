@@ -1,5 +1,7 @@
 # FrameOn MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-frameonlab-frameon-mcp-bd0c0d82/badge.svg)](https://www.tensorblock.co/mcp/servers/github-frameonlab-frameon-mcp-bd0c0d82)
+
 **MCP server for agentic project management.** Tasks, documents, decisions and
 time in one shared team context, reachable by an AI agent over the Model
 Context Protocol.
